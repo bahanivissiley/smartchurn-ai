@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+shap
+fastapi
+uvicorn
+streamlit
+plotly
+seaborn
+matplotlib
+joblib
+python-dotenv
+openpyxl
+pydantic
+imbalanced-learn
+optuna
